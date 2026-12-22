@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-capability-policy",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "private": true,
   "type": "module",
   "description": "A dispatcher for DeepSeek Harness: every tool call is read as a request for a surface (window handle, page element, screen point), one driver per surface per turn, read-only inspection and foregrounding never take the lease, handovers are explicit and audited, and a per-target retry budget stops handover-hopping. Zero dependencies.",

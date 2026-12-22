@@ -5,7 +5,7 @@ DeepSeek Harness 插件：一个**调度器**。每次工具调用被当成一�
 ![DSH](https://img.shields.io/badge/DSH-%3E%3D0.2.1--rc.5%20%3C0.3.0-blue)
 ![CI](https://github.com/Knot-chord/dsh-capability-policy/actions/workflows/ci.yml/badge.svg)
 ![tests](https://img.shields.io/badge/tests-277%20passed-green)
-![version](https://img.shields.io/badge/version-2.0.1-blue)
+![version](https://img.shields.io/badge/version-2.0.2-blue)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
@@ -56,7 +56,7 @@ DeepSeek Harness 插件：一个**调度器**。每次工具调用被当成一�
 ```sh
 dsh plugin --profile desktop add github:Knot-chord/dsh-capability-policy
 # 锁版本
-dsh plugin --profile desktop add "github:Knot-chord/dsh-capability-policy#v2.0.1"
+dsh plugin --profile desktop add "github:Knot-chord/dsh-capability-policy#v2.0.2"
 ```
 
 装完重载 profile 或重启，插件列表出现 `capability-policy` 即可。自测：`node test/policy.test.mjs`（277 项，零依赖）。
@@ -171,7 +171,7 @@ Ask the user to authorize the switch, or set claims.conflict to ask.
 ## 兼容性
 
 - **声明**：DSH `>=0.2.1-rc.5 <0.4.0-0`（`engines.dsh`），Node `>=20`。
-- **实测**：`0.2.2`（`cordis_inspect_query` 逐条核对 `tools/pre-execute`、`tools/execute`、`tools/result`、`agent/turn-stopping`、`agent/disposed` 的签名与类型）。
+- **实测**：`0.2.1-rc.5`、`0.2.2`、`0.3.0-rc.4`（逐条核对 `tools/pre-execute`、`tools/execute`、`tools/result`、`tools.guard`、`systemPrompt.section`、`agent/turn-stopping`、`agent/disposed` 的签名与类型）。
 - `tools/execute` 若不存在或未触发，只会丢失「`ask` 获批后的接管」与「获批退还预算」，检查与占位仍由 `pre-execute` 完成——降级不倒。
 
 ## token 预算
@@ -191,7 +191,7 @@ Ask the user to authorize the switch, or set claims.conflict to ask.
 
 ## 版本
 
-当前版本 2.0.1。每个版本改了什么见 [Releases](https://github.com/Knot-chord/dsh-capability-policy/releases)；这里只描述现在这个版本。
+当前版本 2.0.2。每个版本改了什么见 [Releases](https://github.com/Knot-chord/dsh-capability-policy/releases)；这里只描述现在这个版本。
 
 ## License
 
